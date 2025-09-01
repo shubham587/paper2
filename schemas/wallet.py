@@ -25,3 +25,5 @@ class WalletTransactionResponse(BaseModel):
 class WalletTransactionCreate(BaseModel):
     amount: float
     description: Optional[str] = None
+    recipeient_user_id: Optional[int] = None
+    reference_transaction_id: Optional[int] = None
